@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   // Paste your Google Analytics 4 Measurement ID here (looks like G-ABC123XYZ9).
-  var GA_ID = 'G-359R6K8D4G';
+  var GA_ID = 'G-PSB2SKHJNE';
   var KEY = 'cc-consent-v1', choice = null;
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
