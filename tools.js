@@ -135,6 +135,7 @@
       errEl.textContent = r.err || '';
       if (r.err) return;
       out.innerHTML = r.html; done = true; save();
+      if (window.gtag) window.gtag('event', 'calculator_used', { tool: tool });
     }
 
     var ids = ['age', 'cm', 'ft', 'inch', 'wt', 'act', 'gw', 'pace', 'ex', 'clim', 'pg', 'fm', 'bf'];

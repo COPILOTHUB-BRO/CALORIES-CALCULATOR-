@@ -76,6 +76,7 @@
     $('lv-body').innerHTML = rows; $('levels').hidden = false;
     calculated = true;
     save();
+    if (window.gtag) window.gtag('event', 'calculator_used', { tool: 'calorie' });
   }
 
   function save() {
