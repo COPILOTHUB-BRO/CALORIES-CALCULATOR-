@@ -35,14 +35,8 @@
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="./">Calories Calculator</a>
-  <nav aria-label="Main">
-    <a href="#calculator">Calculator</a>
-    <a href="#method">How it works</a>
-    <a href="#guide">Guide</a>
-    <a href="#foods">Indian foods</a>
-    <a href="#faq">FAQ</a>
-  </nav>
+  <a class="brand" href="index.html">Calories Calculator</a>
+  <nav aria-label="Main"><a href="index.html" aria-current="page">Calorie</a><a href="bmi-calculator.html">BMI</a><a href="tdee-calculator.html">TDEE</a><a href="protein-calculator.html">Protein</a><a href="water-intake-calculator.html">Water</a><a href="food-calories.html">Foods</a></nav>
 </header>
 
 <main>
@@ -121,8 +115,14 @@
       <li><span>To maintain weight</span><b id="tdee"></b></li>
       <li><span>Expected change</span><b id="wk"></b></li>
     </ul>
+    <div id="levels" hidden><p class="lv-title">Your target at each activity level</p><table class="lv"><tbody id="lv-body"></tbody></table></div>
     <p class="note" id="note"></p>
   </aside>
+</section>
+
+<section class="wrap related">
+  <h2>More calculators and guides</h2>
+  <div class="cards"><a href="bmi-calculator.html"><strong>BMI Calculator</strong><span>Body mass index and healthy weight range</span></a><a href="tdee-calculator.html"><strong>TDEE Calculator</strong><span>Total daily energy expenditure by activity level</span></a><a href="bmr-calculator.html"><strong>BMR Calculator</strong><span>Resting calories with three formulas</span></a><a href="protein-calculator.html"><strong>Protein Calculator</strong><span>How many grams of protein you need</span></a><a href="water-intake-calculator.html"><strong>Water Intake Calculator</strong><span>Daily fluids for your weight and activity</span></a><a href="calorie-deficit-calculator.html"><strong>Calorie Deficit Calculator</strong><span>Plan the pace and date of your weight loss</span></a><a href="calorie-meal-plans.html"><strong>1200, 1500 and 2000 Calorie Meal Plans</strong><span>Sample days of eating at three targets</span></a></div>
 </section>
 
 <section class="band" id="method">
@@ -218,6 +218,7 @@
     </tbody>
   </table>
   </div>
+  <p><a href="food-calories.html">See the full food calorie list</a>, with guides for roti, rice, egg, dal, paneer and more.</p>
 </section>
 
 <section class="band" id="faq">
@@ -244,8 +245,13 @@
 </main>
 
 <footer>
-  <div class="wrap">
-    <p><strong>Calories Calculator</strong> gives estimates for general information only. It is not medical advice. Please consult a doctor or dietitian before making big changes to your diet.</p>
+  <div class="wrap foot">
+    <div><h2 class="fh">Calculators</h2><ul><li><a href="index.html">Calorie Calculator</a></li><li><a href="bmi-calculator.html">BMI Calculator</a></li><li><a href="tdee-calculator.html">TDEE Calculator</a></li><li><a href="bmr-calculator.html">BMR Calculator</a></li><li><a href="protein-calculator.html">Protein Calculator</a></li><li><a href="water-intake-calculator.html">Water Intake Calculator</a></li><li><a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a></li><li><a href="calorie-meal-plans.html">1200, 1500 and 2000 Calorie Meal Plans</a></li></ul></div>
+    <div><h2 class="fh">Food calories</h2><ul><li><a href="food-calories.html">All food calories</a></li><li><a href="calories-in-roti.html">Calories in roti</a></li><li><a href="calories-in-rice.html">Calories in rice</a></li><li><a href="calories-in-egg.html">Calories in an egg</a></li><li><a href="calories-in-dal.html">Calories in dal</a></li><li><a href="calories-in-paneer.html">Calories in paneer</a></li></ul></div>
+    <div><h2 class="fh">Site</h2><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy-policy.html">Privacy policy</a></li><li><a href="disclaimer.html">Medical disclaimer</a></li></ul></div>
+  </div>
+  <div class="wrap foot-note">
+    <p><strong>Calories Calculator</strong> gives estimates for general information only. It is not medical advice. Please consult a doctor or registered dietitian before making big changes to your diet.</p>
     <p class="small">&copy; <span id="yr">2026</span> Calories Calculator</p>
   </div>
 </footer>

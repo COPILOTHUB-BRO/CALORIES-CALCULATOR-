@@ -68,6 +68,12 @@
     $('wk').textContent = Math.abs(weekly) < 0.05 ? 'About none' : (weekly < 0 ? 'Lose ' : 'Gain ') + Math.abs(weekly).toFixed(2) + ' kg / week';
     $('note').textContent = note;
     $('empty').hidden = true; $('out').hidden = false; $('facts').hidden = false;
+    var lvl = [[1.2, 'Desk job, little exercise'], [1.375, 'Light activity'], [1.55, 'Moderate activity'], [1.725, 'Very active'], [1.9, 'Extra active']], rows = '';
+    lvl.forEach(function (x) {
+      var t = bmr * x[0]; if (goal === 'lose') t -= 500; if (goal === 'gain') t += 400; if (t < floor) t = floor;
+      rows += '<tr><td>' + x[1] + '</td><td>' + (Math.round(t / 10) * 10).toLocaleString() + ' kcal</td></tr>';
+    });
+    $('lv-body').innerHTML = rows; $('levels').hidden = false;
     calculated = true;
     save();
   }
@@ -95,7 +101,7 @@
     $('calc').reset(); syncUnits();
     ['rp', 'rc', 'rf'].forEach(function (id) { ring($(id), 0, 0); });
     $('kcal').textContent = '\u2014'; $('err').textContent = ''; $('note').textContent = '';
-    $('empty').hidden = false; $('out').hidden = true; $('facts').hidden = true;
+    $('empty').hidden = false; $('out').hidden = true; $('facts').hidden = true; $('levels').hidden = true;
     calculated = false;
     try { localStorage.removeItem(KEY); } catch (e) {}
   }
