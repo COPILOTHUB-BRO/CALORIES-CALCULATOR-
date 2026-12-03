@@ -113,5 +113,7 @@
   });
   $('reset').addEventListener('click', reset);
   $('yr').textContent = new Date().getFullYear();
-  load(); syncUnits();
+  load();
+  try { if (!localStorage.getItem(KEY) && /^en-US/i.test(navigator.language || '')) { $('u-imp').checked = true; } } catch (e) {}
+  syncUnits();
 })();

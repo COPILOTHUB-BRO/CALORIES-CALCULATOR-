@@ -164,7 +164,9 @@
       try { localStorage.removeItem(KEY); } catch (e) {}
     });
     var y = $('yr'); if (y) y.textContent = new Date().getFullYear();
-    load(); syncUnits();
+    load();
+    try { if (!localStorage.getItem(KEY) && /^en-US/i.test(navigator.language || '')) { var ui = $('u-imp'); if (ui) ui.checked = true; } } catch (e) {}
+    syncUnits();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })(typeof window !== 'undefined' ? window : globalThis);
